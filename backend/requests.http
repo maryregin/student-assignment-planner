@@ -1,0 +1,12 @@
+PUT http://localhost:3000/api/assignments/1
+Content-Type: application/json
+
+{
+  "student_name": "Arun",
+  "title": "Complete algebra homework",
+  "subject": "Mathematics",
+  "due_date": "2026-12-08"
+}
+
+###
+DELETE http://localhost:3000/api/assignments/3
